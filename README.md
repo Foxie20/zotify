@@ -1,4 +1,4 @@
-# Zotify
+# zzz
 
 ### A highly customizable music and podcast downloader.
 
